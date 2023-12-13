@@ -47,9 +47,26 @@ self.entries = {}
  def update(self, screen, events):
 ```
 #### Purpose 
-> draws the form and updates all the ui objects (labels, buttons, combo boxes, and entries)
+> draws the form and updates all the UI objects (labels, buttons, combo boxes, and entries)
 
 #### Arguments
 > screen: A surface created by calling the pygame method pygame.display.set_mode((w,h))
 ***
-> events: A dictionary of pygame events necessary for capturing user input. 
+> events: A dictionary of pygame events necessary for capturing user input. Should contain events pygame.MOUSEWHEEL, pygame.TEXTINPUT, and pygame.KEYDOWN
+
+### add_button
+```python
+ def add_button(self, button_name, text, x, y, w, h)
+```
+#### Purpose
+> adds a new button to the self.buttons dictionary
+
+#### Arguments
+> button_name : This is the name or key of the button. This is how the button is accessed. self.buttons[button_name]
+***
+> text : This is the text displayed inside the button
+***
+> x, y : This is the x and y position of the button relative to the form.
+***
+> w, h : This is the width and height of the button
+  
