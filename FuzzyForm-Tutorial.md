@@ -1,7 +1,6 @@
 
-# The Form class
+# Fuzzy Form Tutorial 
 
-The form class can be considered the FuzzyForms Brain. It handles all inputs and drawings of buttons, labels, entries fields, combo boxes, and the form itself. It was designed to be fairly easy to use and implement.
 
 ## Setup The Environment
 
