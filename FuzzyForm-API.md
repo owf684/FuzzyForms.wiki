@@ -219,6 +219,8 @@ This function calls helper functions for input detection, linked function calls,
 #### Arguments
 screen :  A surface created by calling the pygame method pygame.display.set_mode((w,h))
 
+***
+
 ### detect_input
 ```python
 def detect_input(self):
@@ -230,6 +232,9 @@ This is a helper function that monitors the mouse position and buttons. It sets 
 
 #### Arguments
 None | Accesses class members 
+
+***
+
 ### trigger_function
 ```python
 def trigger_function(self)
@@ -240,6 +245,9 @@ This is a helper function that triggers the linked function if any exist.
 **Not intended for public use**
 #### Arguments
 None | Accesses class members
+
+***
+
 ### draw
 ```python
 def draw(self, screen)
@@ -251,6 +259,8 @@ This is a helper function that draws the button.
 #### Arguments
 screen : A surface created by calling the pygame method pygame.display.set_mode((w,h))
 
+***
+
 ### set_text
 ```python
 def set_text(self,text_input)
@@ -260,6 +270,8 @@ This function sets the text of the button. Can be called anytime after the butto
 
 #### Arguments
 text_input : The text that will be displayed inside the button
+
+***
 
 ### connect
 ```python
@@ -272,6 +284,7 @@ This function stores whatever function you pass to it in class member linked fun
 function : This is the function that will be called when the button is pressed. The argument must be a function. 
 
 ***
+
 # The Label Class
 ## Data Members
 ```python
@@ -316,6 +329,8 @@ This function calls a helper function to draw the label
 #### Arguments
 screen : A pygame surface object created by calling pygame.display.set_mode((w,h))
 
+***
+
 ### draw
 ```python
 def draw(self, screen)
@@ -325,6 +340,8 @@ This function blits the text_image surface to the screen
 
 #### Arguments
 screen : A pygame surface object created by calling pygame.display.set_mode((w,h)). Used to blit the text image
+
+***
 
 ### set_text
 ```python 
@@ -337,6 +354,7 @@ This function sets the text of the label
 input_text : This variable will be text displayed by the label
 
 ***
+
 # The Entry Class
 
 ## Data members
@@ -425,6 +443,8 @@ This function calls helper functions for getting input, handling cursor, and dra
 screen : The surface the entry will be drawn on
 events : The event dictionary that will be used to detect TEXTINPUT and KEYDOWN events
 
+***
+
 ### get_input
 ```python
 def get_input(self)
@@ -435,6 +455,8 @@ This function tracks mouse position and buttons and is used to determine whether
 **Not intended for public use**
 #### Arguments
 None | Accesses class members
+
+***
 
 ### handle_input
 ```python
@@ -448,6 +470,8 @@ If the entry is active this function is called and monitors events TEXTINPUT and
 #### Arguments
 None | Accesses class members
 
+***
+
 ### draw
 ```python
 def draw(self, screen)
@@ -459,6 +483,8 @@ This function draws the entry
 #### Arguments
 screen : used to blit text and draw rects
 
+***
+
 ### handle_cursor
 ```python
 def handle_cursor(self)
@@ -469,6 +495,8 @@ This function times the cursor display rate. It is responsible for adding and re
 #### Arguments
 None | Accesses data members
 
+***
+
 ### get_text
 ```python
 def get_text(self)
@@ -478,6 +506,8 @@ This function returns whatever text is inside the entry field.
 
 #### Arguments
 None | Accesses data members.
+
+***
 
 # The Combo Box Class
 ## Global Values
@@ -604,6 +634,8 @@ screen : A surface that is used to draw the combo box
 
 events : A dictionary of pygame events used to track user input
 
+***
+
 ### reset
 ```python
 def reset(self):
@@ -614,6 +646,8 @@ used to clear entries and reset class members y_gap and selected index
 
 #### Arguments
 None | Accesses class memebers
+
+***
 
 ### draw_combo_box
 ```python
@@ -628,6 +662,8 @@ This function draws the combo box.
 #### Arguments
 screen : This variable is used to draw rects and blit surfaces.
 
+***
+
 ### set_position
 ```python
 def set_position(position_vector)
@@ -639,6 +675,8 @@ This function sets the position of the combo box
 #### Arguments
 position_vector : This is a vector object that contains the desired position of the combo box
  
+***
+
 ### get_value
 ```python
 def get_value(self)
@@ -649,6 +687,8 @@ This function returns the value inside the selected entry.
 #### Arguments
 None | Accesses class members
 
+***
+
 ### get_directory
 ```python
 def get_directory(self)
@@ -658,6 +698,8 @@ This returns the directory class member.
 
 #### Arguments
 None | Accesses class members
+
+***
 
 ### add_entry
 ```python
@@ -671,6 +713,8 @@ input_text : This is the desired input to be displayed by the combo box.
 
 directory : This is an optional argument that is used to stored directory paths. Useful for creating a combo box full of files. Store the name of the file in input_text but the path in the directory text.
 
+***
+
 ### truncate_image
 ```python
 def truncate_image(self, entry)
@@ -682,6 +726,8 @@ This function truncates the input_text surface if it exceeds the length of the c
 
 #### Arguments
 entry : the entry to be truncated
+
+***
 
 ### restore_image
 ```python
@@ -696,6 +742,8 @@ This function is used to restore the image when the entry was scrolling and is n
 #### Arguments
 entry: The entry to be restored
 
+***
+
 ### scroll_text
 ```python
 def scroll_text(self, entry)
@@ -708,6 +756,8 @@ This function scrolls the text horizontally of the entry when the combo box is a
 
 #### Arguments
 entry : This is the entry to be scrolled. 
+
+***
 
 ### scroll_entries
 
