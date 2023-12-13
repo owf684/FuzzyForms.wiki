@@ -3,46 +3,8 @@
 The form class can be considered the FuzzyForms Brain. It handles all inputs and drawings of the form itself, buttons, label, entry fields, and combo boxes. It was designed to be fairly easy to use and implement.
 
 
-import pygame
-from button import Button
-from label import Label
-from entry import Entry
-from combo_box import ComboBox
-
-
- class Form:
-    def __init__(self, x, y, w, h):
-
-        self.x = x
-        self.y = y
-        self.w = w
-        self.h = h
-        self.rect = pygame.Rect(x, y, w, h)
-        self.back_rect = pygame.Rect(x - 4, y - 4, w + 8, h + 8)
-        self.render = False
-        self.color = (60, 60, 60)
-        self.back_color = (40, 40, 40)
-        self.buttons = {}
-        self.labels = {}
-        self.combo_boxes = {}
-        self.entries = {}
-
-    def update(self, screen, events):
-        pygame.draw.rect(screen, self.back_color, self.back_rect)
-        pygame.draw.rect(screen, self.color, self.rect)
-
-        for key, button in self.buttons.items():
-            button.update(screen)
-
-        for key, label in self.labels.items():
-            label.update(screen)
-
-        for key, entry in self.entries.items():
-            entry.update(screen, events)
-
-        for key, combo_box in self.combo_boxes.items():
-            combo_box.update(screen, events)
-
+    def update(self, screen, events)
+        
     def add_button(self, button_name, text, x, y, w, h):
         x_position, y_position = self.check_boundaries(x, y, w, h)
         self.buttons[button_name] = Button(text, x_position, y_position, w, h)
