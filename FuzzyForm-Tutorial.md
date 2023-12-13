@@ -6,6 +6,9 @@ The form class can be considered the FuzzyForms Brain. It handles all inputs and
 ## Setup The Environment
 
 ```python
+import pygame
+from form import Form
+
 pygame.init()
 clock = pygame.time.Clock()
 running = True
@@ -22,8 +25,7 @@ This initializes pygame, creates the clock, and sets up the screen we will be dr
 ## Implementing The Form Class
 
 ```python
-import pygame
-from form import Form
+
 x = 10
 y = 10
 w = 400
@@ -33,7 +35,7 @@ new_form.render = True
 
 ```
 
-In this example the Form class was imported. Its position and dimensions were defined with x, y, w, h before being assigned to variable new_form. We will also need to set it's render variable True
+The Forms' position and dimensions were defined with x, y, w, h. Then it is assigned to variable new_form. We will also need to set it's render variable True
 
 ***
 
