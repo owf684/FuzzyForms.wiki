@@ -41,7 +41,9 @@ new_form.add_button('b1','Pull from CB',25,200,100,25)
 new_form.add_button('b2','Add Entry',275,100,100,25)
 ```
 
-This will add two buttons to the form one will have the name 'b1'. Its' position will be at (25, 200) relative to the forms' position. The button will contain the text 'Pull from CB'. The size of the button will be 100 pixels wide, 25 pixels tall. 
+This will add two buttons to the form.
+
+One will have the name 'b1'. Its' position will be at (25, 200) relative to the forms' position. The button will contain the text 'Pull from CB'. The size of the button will be 100 pixels wide, 25 pixels tall. 
 
 The other button will have the name 'b2'.  Its' position will be at (275, 100). The button will contain the text Add Entry. The size of the button will be 100 pixels wide, 25 pixels tall.
 
@@ -84,7 +86,7 @@ This will add an entry to the form with the name 'e1'. Its' position will be (15
 
 ***
 
-Next we to create a dictionary that will capture certain events needed for the form. 
+Next we need to create the events dictionary that will capture certain events needed for the form. 
 
 ```python
 events = {'TextInput': None,
@@ -149,7 +151,7 @@ def add_entry():
     text = new_form.entries['e1'].get_text() # get text inside entry
     new_form.combo_boxes['cb1'].add_entry(text) # add text to combo box
 
-new_form.buttons['b1'].connect(add_entry) # Every time the button b2 is pressed it will execute the add_entry function.
+new_form.buttons['b2'].connect(add_entry) # Every time the button b2 is pressed it will execute the add_entry function.
 
 ```
 
