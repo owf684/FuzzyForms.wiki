@@ -136,12 +136,12 @@ What it looks like. Not pretty but functional. However, we have not yet establis
 
 Before the main game loop we will write two functions. 
 
-Function 1: add_entry()
+Function 1 Requirements: add_entry()
 1. will pull text from the entry e1 and save it in a variable
-2. will add text pulled to the combo box cb1
+2. will add saved text to the combo box cb1
 3. will be called whenever b2 is pressed
 
-Function 2: display_cb()
+Function 2 Requirements: display_cb()
 1. will pull the text from the active entry in the combo box cb1 and save it in a variable
 2. will update the label l1 with the saved text
 3. will be called whenever b1 is pressed
