@@ -10,7 +10,7 @@ from entry import Entry
 from combo_box import ComboBox
 
 
-class Form:
+ class Form:
     def __init__(self, x, y, w, h):
 
         self.x = x
