@@ -6,6 +6,16 @@ The form class can be considered the FuzzyForms Brain. It handles all inputs and
 
 ## Implementing The Form Class
 
+'''python
+import pygame
+from form import Form
+x = 10
+y = 10
+w = 100
+h = 100
+new_form = Form(x, y, w ,h)
+
+'''
 
 
 
