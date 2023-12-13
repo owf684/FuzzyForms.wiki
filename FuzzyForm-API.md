@@ -9,13 +9,5 @@ The form class can be considered the FuzzyForms Brain. It handles all inputs and
 
 ***
 
-`import pygame`
-`from form import Form`
-
-`pygame.init()`
-`clock = pygame.time.Clock()`
-
-`new_form = Form(100,100,400,400)`
 
 
-  > update(self, screen, events)
