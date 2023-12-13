@@ -141,12 +141,12 @@ What it looks like. Not pretty but functional. However, we have not yet establis
 
 ![Screen Shot 2023-12-13 at 5 34 16 AM](https://github.com/owf684/FuzzyForms/assets/35810446/bdc1ab41-df6c-4fae-a4fb-a3ccca7aa442)
 
-# Implementing Behavior 
+## Implementing Behavior 
 
 Before the main game loop we will be writing two functions. One function will add an entry to the combo box by pulling the text from the entry. The Second function will display what ever is selected in the combo box into the text field when a button is pressed.
 
 
-## Function add_entry
+### Function add_entry
 
 ```python
 def add_entry():
@@ -157,7 +157,7 @@ new_form.buttons['b2'].connect(add_entry) # Every time the button b2 is pressed 
 
 ```
 
-## Function display_cb
+### Function display_cb
 
 ```python 
 def display_cb():
