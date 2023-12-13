@@ -42,13 +42,14 @@ self.entries = {}
 
 
 ## Class Functions
+### update
 ```python
  def update(self, screen, events):
 ```
-### Purpose 
+#### Purpose 
 > draws the form and updates all the ui objects (labels, buttons, combo boxes, and entries)
 
-### Arguments
+#### Arguments
 > screen: A surface created by calling the pygame method pygame.display.set_mode((w,h))
 ***
 > events: A dictionary of pygame events necessary for capturing user input. 
