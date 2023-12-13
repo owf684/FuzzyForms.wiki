@@ -55,6 +55,8 @@ screen : A surface created by calling the pygame method pygame.display.set_mode(
 
 events : A dictionary of pygame events necessary for capturing user input. Should contain events pygame.MOUSEWHEEL, pygame.TEXTINPUT, and pygame.KEYDOWN
 
+***
+
 ### add_button
 ```python
  def add_button(self, button_name, text, x, y, w, h)
@@ -71,6 +73,8 @@ text : This is the text displayed inside the button
 x, y : This is the x and y position of the button relative to the form.
 
 w, h : This is the width and height of the button
+
+***
 
 ### add_label
 ```python
@@ -89,6 +93,8 @@ x, y : This is the position of the label relative to the form
 
 font_size : this is the font size of the label's text
 
+***
+
 ### add_entry
 ```python
 def add_entry(self, entry_name, x, y, w, h, font_size)
@@ -102,6 +108,8 @@ x, y : This is the position of the entry
 w, h : This is the width and height of the entry 
 font_size : This is the size of the font size of the text inside the entry 
 
+***
+
 ### add_combo_box
 ```python
 def add_combo_box(self, combo_box_name, x, y, w, h)
@@ -113,6 +121,8 @@ Adds a combo box to the self.combo_boxes dictionary
 combo_box_name : This is the name or key of the combo box. This is how the combo box is accessed. self.combo_boxes[combo_box_name]
 x, y : This is the position of the combo box
 w, h : This is the width ad height of the combo box
+
+***
 
 ### check_boundaries 
 ```python
