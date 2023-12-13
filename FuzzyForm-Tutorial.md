@@ -32,7 +32,7 @@ new_form.render = True
 
 The Forms' position and dimensions were defined with x, y, w, h. Then it is assigned to variable new_form. We will also need to set it's render variable True
 
-## Adding buttons
+## Adding Buttons
 
 ```python
 new_form.add_button('b1','Pull from CB',25,200,100,25)
