@@ -127,8 +127,9 @@ This function is called within the add functions. Not intended for public use.
 x, y : The position of the ui element
 w, h : The width and height of the ui element
 
+***
 
-# The button class 
+# The Button Class
 ## Data Members
 ```python
 self.x = x
@@ -197,3 +198,46 @@ This variable is used to keep track of button presses. It's used to trigger func
 
 ### Hover (self.hover)
 This variable is used for detecting the mouse collision. It's used to change the color of the button to the hover color. 
+
+## Class Functions
+
+### update
+```python
+def update(self, screen)
+```
+#### Purpose 
+This function calls helper functions for input detection, linked function calls, and button drawing.
+#### Arguments
+screen :  A surface created by calling the pygame method pygame.display.set_mode((w,h))
+
+### detect_input
+```python
+def detect_input(self):
+```
+#### Purpose 
+This is a helper function that monitors the mouse position and buttons. It sets relevant flags true or false which determine button behavior.
+
+**Not intended for public use**
+
+#### Arguments
+None | Accesses class members 
+### trigger_function
+```python
+def trigger_function(self)
+```
+#### Purpose
+This is a helper function that triggers the linked function if any exist. 
+
+**Not intended for public use**
+
+### draw
+```python
+def draw(self, screen)
+```
+#### Purpose
+This is a helper function that draws the button.
+
+**Not intended for public use**
+#### Arguments
+screen : A surface created by calling the pygame method pygame.display.set_mode((w,h))
+
