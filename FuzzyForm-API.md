@@ -242,3 +242,22 @@ This is a helper function that draws the button.
 #### Arguments
 screen : A surface created by calling the pygame method pygame.display.set_mode((w,h))
 
+### set_text
+```python
+def set_text(self,text_input)
+```
+#### Purpose
+This function sets the text of the button. Can be called anytime after the button is created. 
+
+#### Arguments
+text_input : The text that will be displayed inside the button
+
+### connect
+```python
+def connect(self, function)
+```
+#### Purpose
+This function stores whatever function you pass to it in class member linked function.
+
+#### Arguments
+function : This is the function that will be called when the button is pressed. The argument must be a function. 
