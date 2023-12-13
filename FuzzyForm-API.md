@@ -75,4 +75,53 @@ w, h : This is the width and height of the button
 ```python
     def add_label(self, label_name, text, x, y, font_size):
 ```
-  
+#### Purpose
+Adds a new label to the self.labels dictionary
+
+#### Arguments
+
+label_name : This is the name or key of the label. This is how the label is accessed. self.labels[label_name]
+
+text : This is the text displayed inside the label
+
+x, y : This is the position of the label relative to the form
+
+font_size : this is the font size of the label's text
+
+### add_entry
+```python
+def add_entry(self, entry_name, x, y, w, h, font_size)
+```
+#### Purpose
+Adds a new entry to the self.entries dictionary
+
+#### Arguments
+entry_name : This is the name or key of the entry. This is how the label is accessed. self.entries[entry_name]
+x, y : This is the position of the entry
+w, h : This is the width and height of the entry 
+font_size : This is the size of the font size of the text inside the entry 
+
+### add_combo_box
+```python
+def add_combo_box(self, combo_box_name, x, y, w, h)
+```
+#### Purpose
+Adds a combo box to the self.combo_boxes dictionary
+
+#### Arguments
+combo_box_name : This is the name or key of the combo box. This is how the combo box is accessed. self.combo_boxes[combo_box_name]
+x, y : This is the position of the combo box
+w, h : This is the width ad height of the combo box
+
+### check_boundaries 
+```python
+def check_boundaries(self, x, y, w, h)
+```
+#### Purpose
+Checks ui elements position in relation to it's size and the forms position and size and returns an x and y position. If the ui element is out of the forms boundary it will correct the x and y position, so that no ui elements will render outside of the form. 
+
+This function is called within the add functions. Not intended for public use. 
+
+#### Arguments
+x, y : The position of the ui element
+w, h : The width and height of the ui element
