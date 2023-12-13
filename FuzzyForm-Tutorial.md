@@ -37,13 +37,16 @@ In this example the Form class was imported. Its position and dimensions were de
 
 ***
 
-Now let's add a button
+Now let's add a couple buttons
 
 ```python
-new_form.add_button('b1','Button',25,200,100,25)
+new_form.add_button('b1','Pull from CB',25,200,100,25)
+new_form.add_button('b2','Add Entry',275,100,100,25)
 ```
 
-this will add a button to the form with the name 'b1'. Its' position will be at (25, 100) relative to the forms' position. The button will contain the text 'Button'. The size of the button will be 100 pixels wide, 25 pixels tall. 
+This will add two buttons to the form one will have the name 'b1'. Its' position will be at (25, 200) relative to the forms' position. The button will contain the text 'Pull from CB'. The size of the button will be 100 pixels wide, 25 pixels tall. 
+
+The other button will have the name 'b2'.  Its' position will be at (275, 100). The button will contain the text Add Entry. The size of the button will be 100 pixels wide, 25 pixels tall.
 
 ***
 
@@ -131,5 +134,16 @@ while running:
     clock.tick(120) / 1000
 
 ```
+
+***
+What it looks like. Not pretty but functional. However, we have not yet established any behavior for these gui elements. Read along to lear how.
+
+![Screen Shot 2023-12-13 at 5 34 16 AM](https://github.com/owf684/FuzzyForms/assets/35810446/bdc1ab41-df6c-4fae-a4fb-a3ccca7aa442)
+
+# Implementing Behavior 
+
+
+
+
 
 
