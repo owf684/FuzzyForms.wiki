@@ -1,7 +1,3 @@
-
-# Fuzzy Form Tutorial 
-
-
 ## Setup The Environment
 
 ```python
