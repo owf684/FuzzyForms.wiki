@@ -586,7 +586,7 @@ def update(self, screen, events)
 ```
 
 #### Purpose
-This calls determines show_entries state and calls helper functions for scrolling entries and drawing the combo box
+This determines show_entries state and calls helper functions for scrolling entries and drawing the combo box
 
 
 #### Arguments
@@ -598,6 +598,7 @@ events : A dictionary of pygame events used to track user input
 ```python
 def reset(self):
 ```
+
 #### Purpose
 used to clear entries and reset class members y_gap and selected index
 
@@ -608,9 +609,12 @@ None | Accesses class memebers
 ```python
 def draw_combo_box(self, screen
 ```
+
 #### Purpose
 This function draws the combo box.
+
 **Not intended for public use**
+
 #### Arguments
 screen : This variable is used to draw rects and blit surfaces.
 
@@ -630,7 +634,7 @@ position_vector : This is a vector object that contains the desired position of 
 def get_value(self)
 ```
 #### Purpose
-This function returns the value inside the selected entry as a str
+This function returns the value inside the selected entry. 
 
 #### Arguments
 None | Accesses class members
@@ -640,7 +644,7 @@ None | Accesses class members
 def get_directory(self)
 ```
 #### Purpose
-this returns the optional class member directory if it is set as a str
+This returns the directory class member.
 
 #### Arguments
 None | Accesses class members
@@ -673,8 +677,10 @@ entry : the entry to be truncated
 ```python
 def restore_image(self, entry)
 ```
+
 #### Purpose
 This function is used to restore the image when the entry was scrolling and is no longer active. 
+
 **Not intended for public use**
 
 #### Arguments
@@ -683,21 +689,25 @@ entry: The entry to be restored
 ### scroll_text
 ```python
 def scroll_text(self, entry)
-``
+```
 
 #### Purpose
 This function scrolls the text horizontally of the entry when the combo box is active and the mouse is hovering over it.
+
 **Not intended for public use**
 
 #### Arguments
 entry : This is the entry to be scrolled. 
 
 ### scroll_entries
+
 ```python
 def scroll_entries(self, events)
 ```
 #### Purpose
 This function scrolls the entries vertically when the combo box is active and a scroll event occurs.
+
+**Not intended for public use.**
 
 #### Arguments
 events : This is the event dictionary containing the pygame.MOUSEWHEEL events 
