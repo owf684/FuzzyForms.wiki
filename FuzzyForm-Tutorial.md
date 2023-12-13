@@ -17,9 +17,7 @@ screen = pygame.display.set_mode((screen_width, screen_height))
 
 This initializes pygame, creates the clock, and sets up the screen we will be drawing the form on.
 
-***
-
-## Implementing The Form Class
+## Adding a Form
 
 ```python
 
@@ -34,9 +32,7 @@ new_form.render = True
 
 The Forms' position and dimensions were defined with x, y, w, h. Then it is assigned to variable new_form. We will also need to set it's render variable True
 
-***
-
-Now let's add a couple buttons
+## Adding buttons
 
 ```python
 new_form.add_button('b1','Pull from CB',25,200,100,25)
@@ -49,9 +45,7 @@ One will have the name 'b1'. Its' position will be at (25, 200) relative to the 
 
 The other button will have the name 'b2'.  Its' position will be at (275, 100). The button will contain the text Add Entry. The size of the button will be 100 pixels wide, 25 pixels tall.
 
-***
-
-Now let's add a label
+## Adding Labels
 
 ```python
 
@@ -61,9 +55,8 @@ new_form.add_label('l1','Hello, World', 150, 200, 12)
 
 This will add a label to the form with the name 'l1'. It will contain the text 'Hello, World'. Its' position will be (150,200) relative to the form. The text will render with a font of 12.
 
-***
 
-Now let's add a combo box and the first entry inside the combo box
+## Adding Combo Boxes
 
 ```python
 
@@ -74,9 +67,8 @@ new_form.combo_boxes['cb1'].add_entry('Hello, World')
 
 This will add a combo box to the form with the name 'cb1'. It's position will be (25,100) relative to the form. It's size will be 100 pixels wide, 25 pixels tall. The combo box's first entry will be 'Hello, World'
 
-***
 
-Now let's add an entry
+## Adding Entries
 
 ```python
 
@@ -86,9 +78,8 @@ new_form.add_entry('e1',150, 100, 100, 25, 12)
 
 This will add an entry to the form with the name 'e1'. Its' position will be (150,100) relative to the form. It's size will be 100 pixels wide, 25 pixels tall. The text rendered in the entry field will have a font size of 12.
 
-***
 
-Next we need to create the events dictionary that will capture certain events needed for the form. 
+## Creating The Events Dictionary
 
 ```python
 events = {'TextInput': None,
@@ -96,10 +87,10 @@ events = {'TextInput': None,
           'MouseWheel': None}
 
 ```
+The events dictionary is important. If the events are not captured, the combo boxes and the entries will not work. 
 
-***
 
-Now finally we will be implementing the main game loop
+## Final Implementation
 ```python
 while running:
 
