@@ -1,3 +1,5 @@
+# Fuzzy Form Tutorial Summary
+This tutorial will cover the implementation of the form class. It shows how to create a form, add a ui element, and how to implement simple behaviors.
 ## Setup The Environment
 
 ```python
