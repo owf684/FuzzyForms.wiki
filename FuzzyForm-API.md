@@ -5,9 +5,9 @@ The form class can be considered the FuzzyForms Brain. It handles all inputs and
 
 ***
 
- Implementing The Class
+ Implementing The Form Class
 
-***
+
 
 
 
