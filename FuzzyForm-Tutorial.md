@@ -17,7 +17,7 @@ new_form = Form(x, y, w ,h)
 
 ```
 
-In this example the Form class was imported. Then its position and dimensions were defined with x, y, w, h.
+In this example the Form class was imported. Its position and dimensions were defined with x, y, w, h before being assigned to variable new_form.
 
 
 
