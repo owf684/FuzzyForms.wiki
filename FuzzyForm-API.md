@@ -17,28 +17,29 @@ self.combo_boxes = {}
 self.entries = {}
 ```
 ### Form Position (self.x, self.y)
-> handles position of the form
+handles position of the form
 
 ### Form Dimensions (self.w, self.h)
-> handles dimensions of the form
+handles dimensions of the form
  
-### Form Rect (self.rect) 
-> self.rect is drawn over self.back_rect to create the illusion of a window with borders.
+### Form Rect (self.rect, self.back_rect) 
+self.rect is drawn over self.back_rect to create the illusion of a window with borders.
 
 ### Form color (self.color,self.back_color)
-> self.color determines the form color. self.back_color determines the border color
+self.color determines the form color. 
+self.back_color determines the border color
 
 ### Button Dictionary (self.buttons)
-> This is a dictionary that stores the names and button objects of the form.
+This is a dictionary that stores the names and button objects of the form.
 
 ### Label Dictionary (self.labels)
-> This is a dictionary that stores the names and label objects of the form.
+This is a dictionary that stores the names and label objects of the form.
 
 ### Combo Box Dictionary  (self.combo_boxes)
-> This is a dictionary that stores the names and combo box objects of the form.
+This is a dictionary that stores the names and combo box objects of the form.
 
 ### Entry Dictionary (self.entries)
-> This is a dictionary that stores the names and entry objects of the form.
+This is a dictionary that stores the names and entry objects of the form.
 
 
 ## Class Functions
