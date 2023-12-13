@@ -138,11 +138,25 @@ while running:
 ```
 
 ***
-What it looks like. Not pretty but functional. However, we have not yet established any behavior for these gui elements. Read along to lear how.
+What it looks like. Not pretty but functional. However, we have not yet established any behavior for these gui elements. Read along to learn how.
 
 ![Screen Shot 2023-12-13 at 5 34 16 AM](https://github.com/owf684/FuzzyForms/assets/35810446/bdc1ab41-df6c-4fae-a4fb-a3ccca7aa442)
 
 # Implementing Behavior 
+
+Before the main game loop we will be writing two functions. One function will add an entry to the combo box by pulling the text from the entry. The Second function will display what ever is selected in the combo box into the text field when a button is pressed.
+
+
+## def add_entry()
+
+```python
+def add_entry():
+    text = new_form.entries['e1'].get_text() # get text inside entry
+    new_form.combo_boxes['cb1'].add_entry(text) # add text to combo box
+
+new_form.buttons['b1'].connect(add_entry) # Every time the button b1 is pressed it will execute the add_entry function.
+
+```
 
 
 
