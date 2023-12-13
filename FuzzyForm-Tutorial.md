@@ -134,7 +134,17 @@ What it looks like. Not pretty but functional. However, we have not yet establis
 
 ## Implementing Behavior 
 
-Before the main game loop we will be writing two functions. One function will add an entry to the combo box by pulling the text from the entry. The Second function will display what ever is selected in the combo box into the text field when a button is pressed.
+Before the main game loop we will write two functions. 
+
+Function 1: add_entry()
+1. will pull text from the entry e1 and save it in a variable
+2. will add text pulled to the combo box cb1
+3. will be called whenever b2 is pressed
+
+Function 2: display_cb()
+1. will pull the text from the active entry in the combo box cb1 and save it in a variable
+2. will update the label l1 with the saved text
+3. will be called whenever b1 is pressed
 
 
 ### Function add_entry
@@ -159,7 +169,8 @@ new_form.buttons['b1'].connect(display_cb) # Every time the button b1 is pressed
 ```
 
 ***
-What it looks like
+### Results
+
 ![Screen Shot 2023-12-13 at 5 51 23 AM](https://github.com/owf684/FuzzyForms/assets/35810446/fbff2e83-9dbc-4dd2-9f39-0ab92be13db7)
 
 
