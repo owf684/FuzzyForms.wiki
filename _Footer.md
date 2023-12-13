@@ -1,0 +1,2 @@
+# Thank You
+If you made it this far, I would like to thank you for looking at my Fuzzy Forms project. This was the result of lots of hard work and painful times trying to implement consistent ui behavior in my other pygame projects. I hope this will help you in your development. 
