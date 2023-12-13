@@ -229,7 +229,8 @@ def trigger_function(self)
 This is a helper function that triggers the linked function if any exist. 
 
 **Not intended for public use**
-
+#### Arguments
+None | Accesses class members
 ### draw
 ```python
 def draw(self, screen)
